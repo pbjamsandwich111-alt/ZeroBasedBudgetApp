@@ -1,7 +1,5 @@
 # Zero-Based Budget App
 
-A beginner-level Java budgeting application using Spring Boot, JSP, Maven, and an H2 database.
-
 ## What it does
 - Creates separate users with their own monthly income, categories, and expenses.
 - Saves information in a local H2 database file.
